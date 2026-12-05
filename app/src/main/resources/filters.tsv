@@ -1,0 +1,31 @@
+# Metro bundle prefix, setting, original expression, replacement expression (tab-separated).
+he	summary	var Ee=t.healthSummary,He=t.todayReadiness	var Ee=null,He=t.todayReadiness
+he	plan	return n.splice(f>=0?f+1:0,0,s),n	return n
+he	homeAd	c.default.createElement(F.OperationalBanner,{width:Ie})	null
+he	consult	e.HealthBannerCard=(0,o.memo)(function(t){	e.HealthBannerCard=(0,o.memo)(function(t){return null;
+he	consult	e.HealthConsultCard=function(){	e.HealthConsultCard=function(){return null;
+he	consult	o.default.createElement(l.TouchableOpacity,{style:[O.card,	false&&o.default.createElement(l.TouchableOpacity,{style:[O.card,
+he	research	o.default.createElement(l.TouchableOpacity,{style:[O.researchCard,	false&&o.default.createElement(l.TouchableOpacity,{style:[O.researchCard,
+he	afu	return o.default.createElement(w.AqInterpretCard,{dataType:"heart_rate"	return null;return o.default.createElement(w.AqInterpretCard,{dataType:"heart_rate"
+he	sleepResearch	ee&&"android"===u.Platform.OS&&o.default.createElement(L.default,{date:E})	null
+he	sleepPlan	o.default.createElement(_.SleepImprovePlanCard,null)	null
+he	weight	var v=new B.WeightLossCompModel;c.push(v);	
+he	weight	Ye&&Qe?u.default.createElement(S.default,{source:"weightManage",calorieGoal:he,isMale:"female"!==Be.gender}):null	null
+he	weightCalories	u.default.createElement(q.WeightDayHeatManagementCard,{date:ae})	null
+he	weightCalories	xLabels:[t.weight.startDate,t.weight.endDate]},w?{extraButton:y.STRINGS.recordDiet}:{}	xLabels:[t.weight.startDate,t.weight.endDate]}
+he	weightCalories	chartColor:"#7C4DFF",lineData:[]},w?{extraButton:y.STRINGS.recordDiet}:{}	chartColor:"#7C4DFF",lineData:[]}
+sp	group	{type:O.SportGroup.type,data:I}	null
+sp	route	R.list.length>0||R.aiOpen?{type:O.SportWay.type,data:R}:null	null
+sp	events	{type:O.ActivityRecommendScreenSection.type,data:	false&&{type:O.ActivityRecommendScreenSection.type,data:
+sp	sportAd	Y.filter(function(t){return t.type===y.EN_COMPONENT_TYPE.BANNER})	Y.filter(function(){return false})
+sp	weightMembership	[Z,$,ee]:[K,Z,$,ee],ne&&h.unshift(ne)	[Z]:[K,Z],ne&&h.unshift(ne)
+sp	weightMembership	bottomInset:te?Fe.bottom:0,skuId:Qe	hideSubscriptionOffer:true,bottomInset:te?Fe.bottom:0,skuId:Qe
+sp	weightMembership	[j,H,O]);return H&&0!==(null==H?void 0:H.length)	[j,H,O]);if(t.hideSubscriptionOffer&&K&&!V)return null;return H&&0!==(null==H?void 0:H.length)
+sp	weightMembership	Yt=(0,M.isWeightLossConversionEligible)($e)	Yt=false
+sp	sportPlanAd	e.fetchPlanTabData=function(){var t,n,o,l,f=arguments	e.fetchPlanTabData=function(){return fetchPlanRows.apply(this,arguments).then(function(rows){return Array.isArray(rows)?rows.filter(t=>t.type!==p.InViewBanner.type):rows})};var fetchPlanRows=function(){var t,n,o,l,f=arguments
+sp	courseAd	[{type:f.SearchHeaderBar.type}].concat((0,n.default)(O))	[{type:f.SearchHeaderBar.type}].concat(O.filter(t=>t.type!==f.InViewBanner.type))
+mi	member	l.default.createElement(s.MembershipCard,null)	null
+mi	member	l.default.createElement(s.UnLoginMembershipCard,null)	null
+mi	mineConsult	l.default.createElement(s.HealthConsultationNew,null)	null
+mi	mineConsult	l.default.createElement(s.UnLoginHealthConsultationNew,null)	null
+mi	habit	l.default.createElement(n.View,{flex:1},u),l.default.createElement(n.View,{width:"10px"}),l.default.createElement(n.View,{flex:1,justifyContent:"space-between"},l.default.createElement(c.SportsHealthWeekly,null),l.default.createElement(n.View,{height:"10px"}),l.default.createElement(f.VitalityCompetitionCard,null))	l.default.createElement(n.View,{flex:1},l.default.createElement(c.SportsHealthWeekly,null)),l.default.createElement(n.View,{width:"10px"}),l.default.createElement(n.View,{flex:1},l.default.createElement(f.VitalityCompetitionCard,null))
