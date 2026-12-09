@@ -1,0 +1,14 @@
+# page | setting | factory marker | expression (@ = JS identifier) | replacement ($n = capture)
+he	summary	.todayReadiness	(@\.push\(\{id:"healthSummary",)	false&&$1
+he	homeAd	.OperationalBanner,	@\.default\.createElement\(@\.OperationalBanner,	false&&$0
+he	weightCalories	.STRINGS.recordDiet	@\?\{extraButton:@\.STRINGS\.recordDiet\}:\{\}	{}
+sp	group	.SportGroup.type,data:	\{type:@\.SportGroup\.type,data:	false&&$0
+sp	route	.SportWay.type,data:	\{type:@\.SportWay\.type,data:	false&&$0
+sp	events	.ActivityRecommendScreenSection.type	\{type:@\.ActivityRecommendScreenSection\.type,data:	false&&$0
+sp	sportAd	.TrainingIndicators.type	(@)\.filter\(function\((@)\)\{return \2\.type===@\.EN_COMPONENT_TYPE\.BANNER\}\)	$1.filter(function(){return false})
+sp	weightMembership	.weightLossPanel?[	\.weightLossPanel\?\[(@),(@),(@)\]:\[(@),\1,\2,\3\]	.weightLossPanel?[$1]:[$4,$1]
+sp	weightMembership	sport.weightLossCenter.button.weightLossWithVip	bottomInset:@\?@\.bottom:0,skuId:@,buttonText:	hideSubscriptionOffer:true,$0
+sp	weightMembership	.paymentPromotion	return (@&&0!==\(null==@\?void 0:@\.length\)\?@\.default\.createElement\(@\.View,\{width:"100%",position:"absolute",bottom:12\+@\+"px",zIndex:2\},!(@)\|\|(@)\?)	if(arguments[0].hideSubscriptionOffer&&$2&&!$3)return null;return $1
+sp	weightMembership	.isWeightLossConversionEligible	\(0,@\.isWeightLossConversionEligible\)\(@\)	false
+sp	sportPlanAd	.fetchPlanTabData=function	(@)\.CourseZoneWrapper\.type(.{0,3000}?)(@)\.fetchPlanTabData=function\(\)	$1.CourseZoneWrapper.type$2$3.fetchPlanTabData=function(){return mihealthPlanRows.apply(this,arguments).then(function(rows){return Array.isArray(rows)?rows.filter(row=>row.type!==$1.InViewBanner.type):rows})};var mihealthPlanRows=function()
+sp	courseAd	.SearchHeaderBar.type	\[\{type:(@)\.SearchHeaderBar\.type\}\]\.concat\(\(0,@\.default\)\((@)\)\)	[{type:$1.SearchHeaderBar.type}].concat($2.filter(row=>row.type!==$1.InViewBanner.type))
